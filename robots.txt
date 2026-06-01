@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://landscape-area.freecadworld.com/sitemap.xml
