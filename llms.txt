@@ -1,0 +1,45 @@
+Landscape Area Estimator
+
+Landscape Area Estimator is a practical cad studio workspace for BIM coordinator teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://landscape-area.freecadworld.com/
+- https://landscape-area.freecadworld.com/tool/
+- https://landscape-area.freecadworld.com/workspace/
+- https://landscape-area.freecadworld.com/reports/
+- https://landscape-area.freecadworld.com/guides/
+- https://landscape-area.freecadworld.com/library/
+- https://landscape-area.freecadworld.com/templates/
+- https://landscape-area.freecadworld.com/compare/
+- https://landscape-area.freecadworld.com/checklists/
+- https://landscape-area.freecadworld.com/integrations/
+- https://landscape-area.freecadworld.com/settings/
+- https://landscape-area.freecadworld.com/plans/
+- https://landscape-area.freecadworld.com/faq/
+- https://landscape-area.freecadworld.com/privacy/
+- https://landscape-area.freecadworld.com/about/
+- https://landscape-area.freecadworld.com/guides/preflight-a-dwg-package-1/
+- https://landscape-area.freecadworld.com/guides/standardize-a-drawing-set-2/
+- https://landscape-area.freecadworld.com/guides/prepare-a-client-handoff-3/
+- https://landscape-area.freecadworld.com/guides/audit-a-template-4/
+- https://landscape-area.freecadworld.com/guides/compare-block-options-5/
+- https://landscape-area.freecadworld.com/guides/document-drawing-assumptions-6/
+- https://landscape-area.freecadworld.com/guides/preflight-a-dwg-package-7/
+- https://landscape-area.freecadworld.com/guides/standardize-a-drawing-set-8/
+- https://landscape-area.freecadworld.com/guides/prepare-a-client-handoff-9/
+- https://landscape-area.freecadworld.com/guides/audit-a-template-10/
+- https://landscape-area.freecadworld.com/guides/compare-block-options-11/
+- https://landscape-area.freecadworld.com/guides/document-drawing-assumptions-12/
+- https://landscape-area.freecadworld.com/guides/preflight-a-dwg-package-13/
+- https://landscape-area.freecadworld.com/guides/standardize-a-drawing-set-14/
+- https://landscape-area.freecadworld.com/guides/prepare-a-client-handoff-15/
+- https://landscape-area.freecadworld.com/guides/audit-a-template-16/
+- https://landscape-area.freecadworld.com/guides/compare-block-options-17/
+- https://landscape-area.freecadworld.com/guides/document-drawing-assumptions-18/
+- https://landscape-area.freecadworld.com/guides/preflight-a-dwg-package-19/
+- https://landscape-area.freecadworld.com/guides/standardize-a-drawing-set-20/
+- https://landscape-area.freecadworld.com/guides/prepare-a-client-handoff-21/
+- https://landscape-area.freecadworld.com/guides/audit-a-template-22/
+- https://landscape-area.freecadworld.com/guides/compare-block-options-23/
+- https://landscape-area.freecadworld.com/guides/document-drawing-assumptions-24/
+- https://landscape-area.freecadworld.com/guides/preflight-a-dwg-package-25/
